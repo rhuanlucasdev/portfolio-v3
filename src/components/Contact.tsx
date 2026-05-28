@@ -107,7 +107,7 @@ export default function Contact() {
           <p>© 2026 Rhuan Lucas. All rights reserved.</p>
           <p>Built with Next.js, TypeScript and love for details.</p>
           <a
-            href="#home"
+            href="/"
             className="transition-colors duration-300 hover:text-white"
           >
             Back to top ↑

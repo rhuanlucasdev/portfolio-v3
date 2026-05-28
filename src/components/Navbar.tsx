@@ -152,7 +152,7 @@ export default function Navbar() {
         <div
           className={`${useAboutTheme ? "text-gray-900" : "text-white"} text-3xl font-heading italic`}
         >
-          <a href="#home">RL.</a>
+          <a href="/">RL.</a>
         </div>
         <button
           className={`md:hidden ${useAboutTheme ? "text-gray-800" : "text-gray-200"} p-2 rounded focus:outline-none`}
@@ -233,7 +233,7 @@ export default function Navbar() {
         >
           <ul className="flex flex-col gap-4">
             {[
-              ["01.", "Home", "#home"],
+              ["01.", "Home", "/"],
               ["02.", "About", "#about"],
               ["03.", "Projects", "#projects"],
               ["04.", "Work", "#work"],
