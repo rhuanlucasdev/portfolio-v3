@@ -24,7 +24,7 @@ const projects = [
     description:
       "A personal finance dashboard for income, expenses, goals and investments, shaped around clear data structure and full-stack product thinking.",
     image: "/images/finly.png",
-    href: "https://github.com/rhuanlucasdev/finly",
+    href: "https://finly-finance.vercel.app/",
   },
   {
     number: "02",
